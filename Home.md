@@ -11,7 +11,7 @@ Please edit this page with links to your homework!
 * [Bryan/the cowboy with the dragon tattoo](http://www.bryanhsu.com/blog3/2017/11/2/moviepy-editing-with-code)
 * [Ariana Vassilopoulou/ Hip-hop video clips are not so bad](https://vimeo.com/240947352)
 * [Dimos / Cartoons](https://www.youtube.com/watch?v=9tlix8RKgdQ&feature=youtu.be)
-* [Alejandro / Faking Facetimes](https://www.youtube.com/watch?v=Z5EdgrqHNyQ&feature=youtu.be)
+* [Alejandro / Faking Facetimes](https://www.youtube.com/watch?v=T96V3B5GZNM&feature=youtu.be)
 * [Koji/roller coaster](https://youtu.be/tCqHHeYMRLI) [code]
 (https://github.com/orz-orz-orz-orz-orz/automating_video/tree/master/assignment1)
 * [Chris Hall / Everyday Feeling] (https://vimeo.com/241087342)
