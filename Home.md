@@ -4,6 +4,7 @@ Please edit this page with links to your homework!
 * [Cristobal/Make me a trailer](https://github.com/cvalenzuela/automating_video/tree/master/work/Make_me_a_trailer)
 * [Steven/A message about the earth](http://stevensimon-portfolio.com/itp/automatingVideo.html)
 * [Tiri/Run](http://xxx.tiri.xxx/automatingvideo-run/)
+* [Jeff/A better place](https://jeff-park.com/blog/2017/11/02/Automating-Video-assignment-1/)
 
 
 ## Project #2
