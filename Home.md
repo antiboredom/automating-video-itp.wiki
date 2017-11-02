@@ -8,11 +8,13 @@ Please edit this page with links to your homework!
 * [Richard/Mendelbrot](https://www.richardlapham.com/itp/2017/11/2/mendelbrot-360)
 * [Yuqiao/Lostintransition](https://drive.google.com/open?id=0B85tA3M1DoQXaUVfbXhOYU53U0k)
 * [Yanlin/Interracial](https://www.youtube.com/watch?v=x6PgLPimqQ0&feature=youtu.be)
+* [Bryan/the cowboy with the dragon tattoo] (http://www.bryanhsu.com/blog3/2017/11/2/moviepy-editing-with-code)
+* [Ariana Vassilopoulou/ Hip-hop video clips are not so bad](https://vimeo.com/240947352)
 
 
 ## Project #2
 * [Student Name/Project Title](http://linktoproject.com)
 
 ## Project #3
-* [Ariana Vassilopoulou/ Hip-hop video clips are not so bad](https://vimeo.com/240947352)
+
 
