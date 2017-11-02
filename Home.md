@@ -12,7 +12,7 @@ Please edit this page with links to your homework!
 * [Ariana Vassilopoulou/ Hip-hop video clips are not so bad](https://vimeo.com/240947352)
 * [Dimos / Cartoons](https://www.youtube.com/watch?v=9tlix8RKgdQ&feature=youtu.be)
 * [Alejandro / Faking Facetimes](https://www.youtube.com/watch?v=T96V3B5GZNM&feature=youtu.be)
-* [Koji / roller coaster](https://youtu.be/tCqHHeYMRLI) [code](https://github.com/orz-orz-orz-orz-orz/automating_video/tree/master/assignment1)
+* [Koji / roller coaster](https://youtu.be/tCqHHeYMRLI) | [code](https://github.com/orz-orz-orz-orz-orz/automating_video/tree/master/assignment1)
 * [Chris Hall / Everyday Feeling](https://vimeo.com/241087342)
 * [Sebastian / 112358132134](https://vimeo.com/241087700)
 * [Paula Leonvendagar] http://www.paulaleonvendagar.com/2017/11/02/assignment1/
