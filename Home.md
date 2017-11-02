@@ -16,8 +16,8 @@ Please edit this page with links to your homework!
 (https://github.com/orz-orz-orz-orz-orz/automating_video/tree/master/assignment1)
 * [Chris Hall / Everyday Feeling] (https://vimeo.com/241087342)
 * [Sebastian / 112358132134](https://vimeo.com/241087700)
-*[Paula Leonvendagar] http://www.paulaleonvendagar.com/2017/11/02/assignment1/
-*[Akmyrat Tuyliyev] (https://youtu.be/YhUTn3rHTyw)
+* [Paula Leonvendagar] http://www.paulaleonvendagar.com/2017/11/02/assignment1/
+* [Akmyrat Tuyliyev] https://youtu.be/YhUTn3rHTyw
 
 
 
