@@ -6,6 +6,7 @@ Please edit this page with links to your homework!
 * [Tiri/Run](http://xxx.tiri.xxx/automatingvideo-run/)
 * [Jeff/A better place](https://jeff-park.com/blog/2017/11/02/Automating-Video-assignment-1/)
 * [Richard/Mendelbrot](https://www.richardlapham.com/itp/2017/11/2/mendelbrot-360)
+* [Yuqiao/Lostintransition](https://drive.google.com/open?id=0B85tA3M1DoQXaUVfbXhOYU53U0k)
 
 
 ## Project #2
