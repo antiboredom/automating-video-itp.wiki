@@ -13,8 +13,8 @@ Please edit this page with links to your homework!
 * [Dimos / Cartoons](https://www.youtube.com/watch?v=9tlix8RKgdQ&feature=youtu.be)
 * [Alejandro / Faking Facetimes](https://www.youtube.com/watch?v=Z5EdgrqHNyQ&feature=youtu.be)
 * [Koji/roller coaster](https://www.youtube.com/watch?v=432dXlsXU8s&feature=youtu.be) [code]
-* [Chris Hall / Everyday Feeling] (https://vimeo.com/241087342)
 (https://github.com/orz-orz-orz-orz-orz/automating_video/tree/master/assignment1)
+* [Chris Hall / Everyday Feeling] (https://vimeo.com/241087342)
 
 
 
