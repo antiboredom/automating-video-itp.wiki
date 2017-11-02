@@ -2,6 +2,8 @@ Please edit this page with links to your homework!
 
 ## Project #1
 * [Cristobal/Make me a trailer](https://github.com/cvalenzuela/automating_video/tree/master/work/Make_me_a_trailer)
+* [Steven/A message about the earth](http://stevensimon-portfolio.com/itp/automatingVideo.html)
+
 
 ## Project #2
 * [Student Name/Project Title](http://linktoproject.com)
