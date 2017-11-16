@@ -28,6 +28,7 @@ Please edit this page with links to your homework!
 * [Cristóbal Valenzuela](https://github.com/cvalenzuela/automating_video/tree/master/work/ip_camera)
 * [Bryan Hsu + Yuqiao Qin](http://172.22.151.17/view/viewer_index.shtml?id=6)
 * [Koji Kanao/ITP Kitchen Surveillance](https://github.com/orz-orz-orz-orz-orz/automating_video/blob/master/assignment2/readme.md)
+* [Alejandro Matamala](https://www.youtube.com/watch?v=cD31YjyAqMQ&feature=youtu.be)
 
 ## Project #3
 
