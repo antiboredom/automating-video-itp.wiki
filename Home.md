@@ -24,7 +24,7 @@ Please edit this page with links to your homework!
 ## Project #2
 * [Student Name/Project Title](http://linktoproject.com)
 * [Paula Leonvendagar/CreatingSequences](http://www.paulaleonvendagar.com/2017/11/16/creating-sequences/)
-
+* [Sebastian Morales](https://www.adorevolution.com/itp/fibonacci)
 
 ## Project #3
 
