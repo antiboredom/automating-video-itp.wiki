@@ -31,6 +31,7 @@ Please edit this page with links to your homework!
 * [Alejandro Matamala](https://www.youtube.com/watch?v=cD31YjyAqMQ&feature=youtu.be)
 * [Richard Lapham](https://www.richardlapham.com/itp/2017/11/16/music-video-battle)
 * [Akmyrat + Tiri]
+* [Steven/The Revolving Cameras](http://stevensimon-portfolio.com/itp/automatingVideo.html)
 
 ## Project #3
 
