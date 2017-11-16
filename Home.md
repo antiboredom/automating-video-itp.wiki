@@ -29,6 +29,7 @@ Please edit this page with links to your homework!
 * [Bryan Hsu + Yuqiao Qin](http://172.22.151.17/view/viewer_index.shtml?id=6) + [video](https://vimeo.com/243212878)
 * [Koji Kanao/ITP Kitchen Surveillance](https://github.com/orz-orz-orz-orz-orz/automating_video/blob/master/assignment2/readme.md)
 * [Alejandro Matamala](https://www.youtube.com/watch?v=cD31YjyAqMQ&feature=youtu.be)
+* [Richard Lapham](https://www.richardlapham.com/itp/2017/11/16/music-video-battle)
 
 ## Project #3
 
