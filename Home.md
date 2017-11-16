@@ -25,6 +25,7 @@ Please edit this page with links to your homework!
 * [Student Name/Project Title](http://linktoproject.com)
 * [Paula Leonvendagar/CreatingSequences](http://www.paulaleonvendagar.com/2017/11/16/creating-sequences/)
 * [Sebastian Morales](https://www.adorevolution.com/itp/fibonacci)
+* [Cristóbal Valenzuela](https://github.com/cvalenzuela/automating_video/tree/master/work/ip_camera)
 
 ## Project #3
 
