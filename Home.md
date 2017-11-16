@@ -27,6 +27,7 @@ Please edit this page with links to your homework!
 * [Sebastian Morales](https://www.adorevolution.com/itp/fibonacci)
 * [Cristóbal Valenzuela](https://github.com/cvalenzuela/automating_video/tree/master/work/ip_camera)
 * [Bryan Hsu + Yuqiao Qin](http://172.22.151.17/view/viewer_index.shtml?id=6)
+* [Koji Kanao/ITP Kitchen Surveillance](https://github.com/orz-orz-orz-orz-orz/automating_video/blob/master/assignment2/readme.md)
 
 ## Project #3
 
