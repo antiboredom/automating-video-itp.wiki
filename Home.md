@@ -24,7 +24,7 @@ Please edit this page with links to your homework!
 ## Project #2
 * [Student Name/Project Title](http://linktoproject.com)
 * [Paula Leonvendagar/CreatingSequences](http://www.paulaleonvendagar.com/2017/11/16/creating-sequences/)
-* [Sebastian Morales](https://www.adorevolution.com/itp/fibonacci)
+* [Sebastian Morales](https://www.adorevolution.com/itp/automatingvideo/fail)
 * [Cristóbal Valenzuela](https://github.com/cvalenzuela/automating_video/tree/master/work/ip_camera)
 * [Bryan Hsu + Yuqiao Qin](http://172.22.151.17/view/viewer_index.shtml?id=6)
 * [Koji Kanao/ITP Kitchen Surveillance](https://github.com/orz-orz-orz-orz-orz/automating_video/blob/master/assignment2/readme.md)
