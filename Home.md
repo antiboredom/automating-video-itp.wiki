@@ -32,7 +32,7 @@ Please edit this page with links to your homework!
 * [Richard Lapham](https://www.richardlapham.com/itp/2017/11/16/music-video-battle)
 * [Akmyrat + Tiri]
 * [Steven/The Revolving Cameras](http://stevensimon-portfolio.com/itp/automatingVideo.html)
-* [Chris Hall/ Little Brother](https://vimeo.com/243218007)
+* [Chris Hall/ Little Brother](https://vimeo.com/243218007) [blog post] (http://www.chrissyelie.com/2017/11/17/tiny-brother-a-short-video-installation-made-with-code/)
 
 ## Project #3
 
