@@ -30,7 +30,7 @@ Please edit this page with links to your homework!
 * [Koji Kanao/ITP Kitchen Surveillance](https://github.com/orz-orz-orz-orz-orz/automating_video/blob/master/assignment2/readme.md)
 * [Alejandro Matamala](https://www.youtube.com/watch?v=cD31YjyAqMQ&feature=youtu.be)
 * [Richard Lapham](https://www.richardlapham.com/itp/2017/11/16/music-video-battle)
-* [Akmyrat + Tiri]
+* [Akmyrat + Tiri](http://xxx.tiri.xxx/2017spaceodyssey/)
 * [Steven/The Revolving Cameras](http://stevensimon-portfolio.com/itp/automatingVideo.html)
 * [Chris Hall/ Little Brother](https://vimeo.com/243218007) + [blog post](http://www.chrissyelie.com/2017/11/17/tiny-brother-a-short-video-installation-made-with-code/)
 
