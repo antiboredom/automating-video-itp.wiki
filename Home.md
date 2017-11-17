@@ -32,7 +32,7 @@ Please edit this page with links to your homework!
 * [Richard Lapham](https://www.richardlapham.com/itp/2017/11/16/music-video-battle)
 * [Akmyrat + Tiri]
 * [Steven/The Revolving Cameras](http://stevensimon-portfolio.com/itp/automatingVideo.html)
-* [Chris Hall] (vimeo.com/243218007)
+* [Chris Hall] (https://vimeo.com/243218007)
 
 ## Project #3
 
