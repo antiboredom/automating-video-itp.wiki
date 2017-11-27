@@ -17,6 +17,7 @@ Please edit this page with links to your homework!
 * [Sebastian / 112358132134](https://vimeo.com/241087700)
 * [Paula Leonvendagar] http://www.paulaleonvendagar.com/2017/11/02/assignment1/
 * [Akmyrat Tuyliyev](https://youtu.be/YhUTn3rHTyw/)
+* [Anne-Michelle Gallero](http://www.a-m-gallero.com/2017/11/02/automating-video/)
 
 
 
@@ -33,6 +34,7 @@ Please edit this page with links to your homework!
 * [Akmyrat + Tiri](http://xxx.tiri.xxx/2017spaceodyssey/)
 * [Steven/The Revolving Cameras](http://stevensimon-portfolio.com/itp/automatingVideo.html)
 * [Chris Hall/ Little Brother](https://vimeo.com/243218007) + [blog post](http://www.chrissyelie.com/2017/11/17/tiny-brother-a-short-video-installation-made-with-code/)
+* [Anne-Michelle Gallero](http://www.a-m-gallero.com/2017/11/16/automating-video-week-4-project-2/)
 
 ## Project #3
 
