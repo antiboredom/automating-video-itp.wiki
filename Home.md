@@ -40,7 +40,7 @@ Please edit this page with links to your homework!
 
 * [Steven/Black and white video creator](http://stevensimon-portfolio.com/itp/automatingVideo.html)
 * [Anne-Michelle Gallero/Collages](http://www.a-m-gallero.com/2017/12/07/automating-video-week-6-project-3/)
-* Alejandro Matamala[Unsecured Landscapes](http://unsecured-landscapes.matamala.info/) - [Twitter Bot](https://twitter.com/laroja_campeon)
+* Alejandro Matamala [Unsecured Landscapes](http://unsecured-landscapes.matamala.info/) - [Twitter Bot](https://twitter.com/laroja_campeon)
 
 
 
