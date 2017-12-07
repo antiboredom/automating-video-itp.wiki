@@ -38,4 +38,4 @@ Please edit this page with links to your homework!
 
 ## Project #3
 
-
+* [Steven/Black and white video creator](http://stevensimon-portfolio.com/itp/automatingVideo.html)
