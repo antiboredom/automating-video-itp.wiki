@@ -44,7 +44,7 @@ Please edit this page with links to your homework!
 * [Paula Leonvendagar](http://www.paulaleonvendagar.com/2017/12/07/dreamsequences_finalproject/)
 * [Cristóbal Valenzuela/Scenescoop](https://github.com/cvalenzuela/scenescoop)
 * [Dimos Markopoulos/Twitter AntiPrivacy](https://www.youtube.com/watch?v=Bhjj10nbaXs)
-* [Chris Hall/Stories from the Casting Couch] (https://vimeo.com/246358387)
+* [Chris Hall/Stories from the Casting Couch](https://vimeo.com/246358387)
 
 
 
